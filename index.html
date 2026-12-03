@@ -188,6 +188,9 @@
       footer h3{ color:#fff; font-size:1.15rem; }
       footer p{ margin:6px 0 0; font-size:.92rem; max-width:30rem; }
       footer a{ color:#ffd9a8; }
+      .visitcount{ flex-basis:100%; margin-top:8px; font-size:.8rem; color:#9db89d; }
+      .visitcount div{ border:0 !important; background:transparent !important; box-shadow:none !important; padding:0 !important; margin:0 !important; }
+      .visitcount #gcvc-views{ font-weight:600; }
 
       /* modal */
       .backdrop{ position:fixed; inset:0; background:rgba(10,18,12,.62); display:none; align-items:flex-end; justify-content:center; z-index:50; }
@@ -575,6 +578,7 @@
           Email <a href="mailto:markcummings312@gmail.com">markcummings312@gmail.com</a><br />
           Directory data: fresh county lists received Nov–Dec 2026; February–March 2026 pulls in the archive bundle.</p>
         </div>
+        <div id="visitcount" class="visitcount"></div>
       </div>
     </footer>
 
@@ -885,6 +889,12 @@
       }).join("");
 
       render();
+    </script>
+    <script data-goatcounter="https://texastaxsaleoverages.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+    <script>
+      if (window.goatcounter && window.goatcounter.visit_count) {
+        window.goatcounter.visit_count({append: '#visitcount', path: 'TOTAL', no_branding: true});
+      }
     </script>
   </body>
 </html>
