@@ -56,13 +56,14 @@
 
       /* hero */
       .hero{ padding:44px 0 8px; }
-      .hero-grid{ display:grid; grid-template-columns:1.15fr .85fr; gap:36px; align-items:center; }
+      .hero-grid{ display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:start; }
       .kicker{ font-size:.8rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--rust); margin:0 0 14px; }
       h1{ font-size:clamp(2.1rem, 5vw, 3.4rem); font-weight:900; letter-spacing:-.01em; }
       h1 .accent{ color:var(--green); }
       .lede{ font-size:1.13rem; color:var(--ink2); margin:18px 0 0; max-width:36rem; }
       .lede strong{ color:var(--ink); }
-      .hero-ctas{ display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+      .hero-ctas{ display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+      .hero-ctas .btn{ flex:1 1 0; white-space:nowrap; }
       .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 20px; border-radius:8px; font-weight:700; font-size:.98rem; text-decoration:none; border:2px solid var(--green); cursor:pointer; background:var(--green); color:#fff; min-height:44px; }
       .btn:hover{ filter:brightness(1.08); }
       .btn.ghost{ background:transparent; color:var(--green); }
@@ -78,10 +79,10 @@
       .hero-photo .stamp .mono{ color:var(--rust); font-size:1rem; }
 
       /* stats ledger */
-      .ledger{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; background:var(--surface); border:1px solid var(--line); border-radius:10px; margin:36px 0 6px; overflow:hidden; }
-      .ledger div{ padding:18px 20px; border-left:1px solid var(--line); }
+      .ledger{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; background:var(--surface); border:1px solid var(--line); border-radius:10px; margin:22px 0 6px; overflow:hidden; }
+      .ledger div{ padding:26px 22px; border-left:1px solid var(--line); }
       .ledger div:first-child{ border-left:none; }
-      .ledger .num{ font-family:"IBM Plex Mono", monospace; font-size:clamp(1.4rem,3vw,2rem); font-weight:600; color:var(--green); display:block; }
+      .ledger .num{ font-family:"IBM Plex Mono", monospace; font-size:clamp(1.7rem,3.4vw,2.4rem); font-weight:600; color:var(--green); display:block; }
       .ledger .lbl{ font-size:.85rem; color:var(--ink2); display:block; margin-top:2px; }
       .updated{ font-size:.82rem; color:var(--ink2); margin:10px 2px 0; }
 
@@ -234,16 +235,17 @@
             <p class="kicker">Texas Tax Sale Excess Proceeds</p>
             <h1>Millions of dollars from Texas tax sales are sitting in <span class="accent">county courthouses</span> — here’s how to find it.</h1>
             <p class="lede">When a property sells at a Texas tax foreclosure sale for more than the taxes owed, the extra money — the <strong>excess proceeds</strong>, also called tax sale surplus or overages — is held by the county for the former owner. This directory tracks <strong>Texas excess proceeds in all 254 counties</strong>: which ones publish a list, who to contact, and how to get it — free, or done for you.</p>
-            <div class="hero-ctas">
-              <a class="btn" href="#directory">Browse the counties</a>
-              <a class="btn ghost" href="#access">Get free county contacts</a>
-              <a class="btn ghost" href="#claim-guide">How to claim — the guide</a>
-            </div>
           </div>
           <figure class="hero-photo" style="margin:0">
-            <img src="bexar-tax-sale-hero.jpg" alt="A Bexar County tax sale on the courthouse lawn in San Antonio — the constable reads properties from the podium as a crowd of bidders listens" width="1200" height="800" />
-            <figcaption>A Bexar County tax sale on the courthouse lawn in San Antonio — the constable at the podium, bidders gathered around. The surplus from each sale is what lands in the county registry.</figcaption>
+            <img src="bexar-tax-sale-hero.jpg" alt="A Bexar County tax sale on the courthouse lawn in San Antonio — the sheriff's deputy reads properties from the podium as a crowd of bidders listens" width="1200" height="800" />
+            <figcaption>A Bexar County tax sale on the courthouse lawn in San Antonio — the sheriff's deputy at the podium, bidders gathered around. The surplus from each sale is what lands in the county registry.</figcaption>
           </figure>
+        </div>
+
+        <div class="hero-ctas">
+          <a class="btn" href="#directory">Browse the counties</a>
+          <a class="btn ghost" href="#access">Get free county contacts</a>
+          <a class="btn ghost" href="#claim-guide">How to claim — the guide</a>
         </div>
 
         <div class="ledger" role="group" aria-label="Directory totals">
@@ -293,7 +295,7 @@
           <div class="note-box">
             <h3>Mortgage foreclosure surplus is not included</h3>
             <p>There are no mortgage foreclosure surplus lists here, for two reasons. First, they can’t really be accumulated: counties don’t keep that information — it would have to come from trustees or attorneys, case by case, and it is very difficult to get. Second, the numbers can’t be trusted. On a mortgage foreclosure, a property can sell for more than the trustee’s minimum bid and look like it left a surplus — but trustee minimum bids are unreliable, and often significantly more is actually owed on the property. An apparent mortgage “overage” may be no overage at all. Tax foreclosure records, kept by the county, don’t have that problem.</p>
-            <figure class="inline-photo"><img src="bexar-tax-sale-podium.jpg" alt="A constable reads properties from the podium at a Bexar County tax sale" width="1200" height="800" /><figcaption>A Bexar County tax sale, first Tuesday of the month, on the courthouse lawn.</figcaption></figure>
+            <figure class="inline-photo"><img src="bexar-tax-sale-podium.jpg" alt="A sheriff's deputy reads properties from the podium at a Bexar County tax sale" width="1200" height="800" /><figcaption>A Bexar County tax sale, first Tuesday of the month, on the courthouse lawn.</figcaption></figure>
           </div>
           <div class="note-box">
             <h3>Listed amounts are gross, not net — and the balance can drop soon after the sale</h3>
