@@ -1,0 +1,79 @@
+# Texas Excess Proceeds Directory
+
+Texas tax foreclosure excess proceeds (tax sale surplus / overages), county by county. Tax foreclosure only, not mortgage surplus. Only cases of $5,000 or more are listed; amounts are gross and county-reported — confirm current balances with the county district clerk before spending time or money. Claims generally must be filed within two years of the sale date (Texas Tax Code Section 34.04).
+
+Homepage: https://texastaxsaleoverages.com/
+
+## County pages
+
+- Angelina County, Texas: 0 cases of $5,000+, $0 held — https://texastaxsaleoverages.com/counties/angelina.html
+- Aransas County, Texas: 5 cases of $5,000+, $179,769 held — https://texastaxsaleoverages.com/counties/aransas.html
+- Atascosa County, Texas: 7 cases of $5,000+, $91,623 held — https://texastaxsaleoverages.com/counties/atascosa.html
+- Austin County, Texas: 5 cases of $5,000+, $125,301 held — https://texastaxsaleoverages.com/counties/austin.html
+- Bee County, Texas: 9 cases of $5,000+, $195,956 held — https://texastaxsaleoverages.com/counties/bee.html
+- Bell County, Texas: 56 cases of $5,000+, $1,094,009 held — https://texastaxsaleoverages.com/counties/bell.html
+- Bexar County, Texas: 41 cases of $5,000+, $1,084,418 held — https://texastaxsaleoverages.com/counties/bexar.html
+- Brazoria County, Texas: 30 cases of $5,000+, $937,707 held — https://texastaxsaleoverages.com/counties/brazoria.html
+- Brazos County, Texas: 18 cases of $5,000+, $473,802 held — https://texastaxsaleoverages.com/counties/brazos.html
+- Burnet County, Texas: 18 cases of $5,000+, $404,117 held — https://texastaxsaleoverages.com/counties/burnet.html
+- Caldwell County, Texas: 0 cases of $5,000+, $0 held — https://texastaxsaleoverages.com/counties/caldwell.html
+- Cameron County, Texas: 245 cases of $5,000+, $5,499,057 held — https://texastaxsaleoverages.com/counties/cameron.html
+- Chambers County, Texas: 9 cases of $5,000+, $0 held — https://texastaxsaleoverages.com/counties/chambers.html
+- Cooke County, Texas: 10 cases of $5,000+, $236,614 held — https://texastaxsaleoverages.com/counties/cooke.html
+- Coryell County, Texas: 6 cases of $5,000+, $137,209 held — https://texastaxsaleoverages.com/counties/coryell.html
+- Dallas County, Texas: 93 cases of $5,000+, $4,752,603 held — https://texastaxsaleoverages.com/counties/dallas.html
+- Denton County, Texas: 13 cases of $5,000+, $1,281,663 held — https://texastaxsaleoverages.com/counties/denton.html
+- Ector County, Texas: 57 cases of $5,000+, $1,397,240 held — https://texastaxsaleoverages.com/counties/ector.html
+- El Paso County, Texas: 84 cases of $5,000+, $3,209,499 held — https://texastaxsaleoverages.com/counties/el-paso.html
+- Ellis County, Texas: 21 cases of $5,000+, $964,875 held — https://texastaxsaleoverages.com/counties/ellis.html
+- Fort Bend County, Texas: 70 cases of $5,000+, $2,732,846 held — https://texastaxsaleoverages.com/counties/fort-bend.html
+- Galveston County, Texas: 117 cases of $5,000+, $4,671,222 held — https://texastaxsaleoverages.com/counties/galveston.html
+- Guadalupe County, Texas: 11 cases of $5,000+, $223,652 held — https://texastaxsaleoverages.com/counties/guadalupe.html
+- Hale County, Texas: 5 cases of $5,000+, $161,876 held — https://texastaxsaleoverages.com/counties/hale.html
+- Hardin County, Texas: 6 cases of $5,000+, $217,146 held — https://texastaxsaleoverages.com/counties/hardin.html
+- Harris County, Texas: 582 cases of $5,000+, $16,374,673 held — https://texastaxsaleoverages.com/counties/harris.html
+- Henderson County, Texas: 93 cases of $5,000+, $1,410,571 held — https://texastaxsaleoverages.com/counties/henderson.html
+- Hidalgo County, Texas: 215 cases of $5,000+, $4,486,679 held — https://texastaxsaleoverages.com/counties/hidalgo.html
+- Hill County, Texas: 39 cases of $5,000+, $1,486,492 held — https://texastaxsaleoverages.com/counties/hill.html
+- Hood County, Texas: 15 cases of $5,000+, $233,511 held — https://texastaxsaleoverages.com/counties/hood.html
+- Hopkins County, Texas: 0 cases of $5,000+, $0 held — https://texastaxsaleoverages.com/counties/hopkins.html
+- Houston County, Texas: 4 cases of $5,000+, $84,092 held — https://texastaxsaleoverages.com/counties/houston.html
+- Hunt County, Texas: 74 cases of $5,000+, $1,328,643 held — https://texastaxsaleoverages.com/counties/hunt.html
+- Jackson County, Texas: 2 cases of $5,000+, $74,320 held — https://texastaxsaleoverages.com/counties/jackson.html
+- Jefferson County, Texas: 24 cases of $5,000+, $413,695 held — https://texastaxsaleoverages.com/counties/jefferson.html
+- Kaufman County, Texas: 9 cases of $5,000+, $272,981 held — https://texastaxsaleoverages.com/counties/kaufman.html
+- Kerr County, Texas: 12 cases of $5,000+, $437,174 held — https://texastaxsaleoverages.com/counties/kerr.html
+- Lamar County, Texas: 2 cases of $5,000+, $38,802 held — https://texastaxsaleoverages.com/counties/lamar.html
+- Liberty County, Texas: 129 cases of $5,000+, $2,342,062 held — https://texastaxsaleoverages.com/counties/liberty.html
+- Llano County, Texas: 9 cases of $5,000+, $187,039 held — https://texastaxsaleoverages.com/counties/llano.html
+- Lubbock County, Texas: 17 cases of $5,000+, $382,795 held — https://texastaxsaleoverages.com/counties/lubbock.html
+- Matagorda County, Texas: 46 cases of $5,000+, $896,973 held — https://texastaxsaleoverages.com/counties/matagorda.html
+- Midland County, Texas: 27 cases of $5,000+, $761,573 held — https://texastaxsaleoverages.com/counties/midland.html
+- Montague County, Texas: 10 cases of $5,000+, $308,663 held — https://texastaxsaleoverages.com/counties/montague.html
+- Montgomery County, Texas: 54 cases of $5,000+, $2,807,821 held — https://texastaxsaleoverages.com/counties/montgomery.html
+- Nacogdoches County, Texas: 3 cases of $5,000+, $28,477 held — https://texastaxsaleoverages.com/counties/nacogdoches.html
+- Nueces County, Texas: 47 cases of $5,000+, $779,166 held — https://texastaxsaleoverages.com/counties/nueces.html
+- Orange County, Texas: 26 cases of $5,000+, $609,445 held — https://texastaxsaleoverages.com/counties/orange.html
+- Parker County, Texas: 35 cases of $5,000+, $615,556 held — https://texastaxsaleoverages.com/counties/parker.html
+- Polk County, Texas: 42 cases of $5,000+, $698,848 held — https://texastaxsaleoverages.com/counties/polk.html
+- Potter County, Texas: 24 cases of $5,000+, $751,893 held — https://texastaxsaleoverages.com/counties/potter.html
+- Rockwall County, Texas: 3 cases of $5,000+, $61,365 held — https://texastaxsaleoverages.com/counties/rockwall.html
+- Rusk County, Texas: 6 cases of $5,000+, $180,907 held — https://texastaxsaleoverages.com/counties/rusk.html
+- San Patricio County, Texas: 3 cases of $5,000+, $128,995.47 held — https://texastaxsaleoverages.com/counties/san-patricio.html
+- Smith County, Texas: 45 cases of $5,000+, $967,635 held — https://texastaxsaleoverages.com/counties/smith.html
+- Tarrant County, Texas: 4 cases of $5,000+, $56,233 held — https://texastaxsaleoverages.com/counties/tarrant.html
+- Taylor County, Texas: 24 cases of $5,000+, $490,786 held — https://texastaxsaleoverages.com/counties/taylor.html
+- Tom Green County, Texas: 24 cases of $5,000+, $471,735 held — https://texastaxsaleoverages.com/counties/tom-green.html
+- Travis County, Texas: 12 cases of $5,000+, $503,082 held — https://texastaxsaleoverages.com/counties/travis.html
+- Tyler County, Texas: 0 cases of $5,000+, $0 held — https://texastaxsaleoverages.com/counties/tyler.html
+- Upshur County, Texas: 19 cases of $5,000+, $385,381 held — https://texastaxsaleoverages.com/counties/upshur.html
+- Uvalde County, Texas: 6 cases of $5,000+, $108,794.63 held — https://texastaxsaleoverages.com/counties/uvalde.html
+- Victoria County, Texas: 7 cases of $5,000+, $121,912 held — https://texastaxsaleoverages.com/counties/victoria.html
+- Walker County, Texas: 22 cases of $5,000+, $433,239 held — https://texastaxsaleoverages.com/counties/walker.html
+- Waller County, Texas: 14 cases of $5,000+, $303,115 held — https://texastaxsaleoverages.com/counties/waller.html
+- Webb County, Texas: 89 cases of $5,000+, $3,415,981 held — https://texastaxsaleoverages.com/counties/webb.html
+- Wharton County, Texas: 28 cases of $5,000+, $610,927 held — https://texastaxsaleoverages.com/counties/wharton.html
+- Williamson County, Texas: 19 cases of $5,000+, $432,951 held — https://texastaxsaleoverages.com/counties/williamson.html
+- Wilson County, Texas: 2 cases of $5,000+, $149,661 held — https://texastaxsaleoverages.com/counties/wilson.html
+- Wise County, Texas: 12 cases of $5,000+, $156,676 held — https://texastaxsaleoverages.com/counties/wise.html
+- Wood County, Texas: 9 cases of $5,000+, $573,894 held — https://texastaxsaleoverages.com/counties/wood.html
