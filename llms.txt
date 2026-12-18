@@ -15,6 +15,7 @@ Homepage: https://texastaxsaleoverages.com/
 - Bexar County, Texas: 41 cases of $5,000+, $1,084,418 held — https://texastaxsaleoverages.com/counties/bexar.html
 - Brazoria County, Texas: 30 cases of $5,000+, $937,707 held — https://texastaxsaleoverages.com/counties/brazoria.html
 - Brazos County, Texas: 18 cases of $5,000+, $473,802 held — https://texastaxsaleoverages.com/counties/brazos.html
+- Brown County, Texas: 13 cases of $5,000+, $216,267 held — https://texastaxsaleoverages.com/counties/brown.html
 - Burnet County, Texas: 18 cases of $5,000+, $404,117 held — https://texastaxsaleoverages.com/counties/burnet.html
 - Caldwell County, Texas: 0 cases of $5,000+, $0 held — https://texastaxsaleoverages.com/counties/caldwell.html
 - Cameron County, Texas: 245 cases of $5,000+, $5,499,057 held — https://texastaxsaleoverages.com/counties/cameron.html
